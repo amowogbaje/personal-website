@@ -8,9 +8,10 @@ document.getElementById('y').textContent=new Date().getFullYear();
 document.body.insertAdjacentHTML('beforeend','<div class="util"><a href="tel:+2340000000000">Call</a><a href="https://wa.me/2340000000000">WhatsApp</a></div>');
 const f=document.getElementById('enquiry');
 if(f){const s=[...f.querySelectorAll('fieldset')],p=document.getElementById('prog');let i=0;
-const show=()=>{s.forEach((x,k)=>x.hidden=k!=i);p.textContent=`Step ${i+1} of ${s.length}`;f.querySelector('[data-back]').hidden=i==0;f.querySelector('[data-next]').textContent=i==s.length-1?'Send enquiry':'Continue'};
-f.querySelector('[data-back]').onclick=()=>{i--;show()};
-f.onsubmit=async e=>{e.preventDefault();if(i<s.length-1){i++;show();return}
+f.noValidate=true;const ok=()=>[...s[i].querySelectorAll('input,select,textarea')].every(x=>x.reportValidity());
+const show=g=>{s.forEach((x,k)=>x.hidden=k!=i);p.textContent=`Step ${i+1} of ${s.length}`;f.querySelector('[data-back]').hidden=i==0;f.querySelector('[data-next]').textContent=i==s.length-1?'Send enquiry':'Continue';if(g){f.scrollIntoView({behavior:'smooth',block:'start'});const t=s[i].querySelector('input,select,textarea');t&&t.focus({preventScroll:true})}};
+f.querySelector('[data-back]').onclick=()=>{i--;show(1)};
+f.onsubmit=async e=>{e.preventDefault();if(!ok())return;if(i<s.length-1){i++;show(1);return}
 const btn=f.querySelector('[data-next]'),fd=new FormData(f),cfg=window.ATELIER_FORM||{};
 if(fd.get('website'))return; fd.delete('website');
 const old=f.querySelector('.err');if(old)old.remove();
