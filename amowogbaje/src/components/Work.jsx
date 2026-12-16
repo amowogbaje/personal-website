@@ -94,7 +94,7 @@ export default function Work() {
             </a>
           </div>
         </Reveal>
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5 md:gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-5 md:gap-6">
           {featured.map((p, i) => (
             <Reveal key={p.slug} delay={i * 90} className="h-full">
               <WorkCard p={p} clamp />

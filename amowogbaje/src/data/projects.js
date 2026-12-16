@@ -76,6 +76,36 @@ export const projects = [
     "stack": ["Express.js", "React + Vite"],
     "summary": "Full-stack support board built with Express.js and React + Vite, designed to help users raise, track, and manage support requests through a centralized platform.",
     "pr": "#07"
+  },
+  {
+    "status": "live demo",
+    "statusColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "title": "Solar CRM",
+    "href": "https://solar.amowogbaje.com",
+    "linkLabel": "solar.amowogbaje.com",
+    "stack": ["Laravel", "Docker"],
+    "summary": "A CRM for solar businesses. Manage leads, site visits, quotations, projects and orders in one platform, with a dashboard for follow-ups and revenue, and built-in calculators.",
+    "pr": "#08"
+  },
+  {
+    "status": "live demo",
+    "statusColor": "bg-sky-500/10 text-sky-400 border-sky-500/30",
+    "title": "TermLedger",
+    "href": "https://school.amowogbaje.com",
+    "linkLabel": "school.amowogbaje.com",
+    "stack": ["Laravel", "MySQL", "Payments"],
+    "summary": "A report card and fees payment app for schools. Teachers publish termly results, parents view report cards and pay school fees online through a parent portal, and the school keeps one record of both.",
+    "pr": "#09"
+  },
+  {
+    "status": "in progress",
+    "statusColor": "bg-amber-500/10 text-amber-400 border-amber-500/30",
+    "title": "LendLoop",
+    "href": "https://github.com/amowogbaje/lendloop",
+    "linkLabel": "github.com/amowogbaje/lendloop",
+    "stack": ["Next.js", "TypeScript", "Convex", "Clerk", "n8n"],
+    "summary": "A neighbourhood tool-lending board. Neighbours list tools they can spare and request to borrow them for a date range, with a calendar that blocks booked days, approval flows, admin tools, and n8n-powered notifications and overdue reminders.",
+    "pr": "#10"
   }
 ]
 
@@ -87,7 +117,10 @@ export const SLUG = {
   Storyverse: 'storyverse',
   'AI Video Generator': 'ai-video-generator',
   HelpBoard: 'helpboard',
+  'Solar CRM': 'solar-crm',
+  TermLedger: 'termledger',
+  LendLoop: 'lendloop',
 }
 // Homepage shows only these, in this order. Everything else lives on /work.
-export const FEATURED = ['storyverse', 'craftprofessor', 'jobs']
+export const FEATURED = ['storyverse', 'craftprofessor', 'jobs', 'lendloop']
 export const allProjects = projects.map((p) => ({ ...p, slug: SLUG[p.title], image: `/images/projects/${SLUG[p.title]}.webp` }))

@@ -18,6 +18,9 @@
 - [Storyverse](https://storyverse.amowogbaje.com): serialized-fiction platform with multi-gateway subscriptions.
 - [CraftProfessor Story Engine](https://craftprofessor.amowogbaje.com/): AI content pipeline publishing to Pinterest.
 - [Jobs](https://jobs.amowogbaje.com): experimental job board and application tracker.
+- [Solar CRM](https://solar.amowogbaje.com): Laravel CRM for solar businesses (leads, site visits, quotations, projects, orders).
+- [TermLedger](https://school.amowogbaje.com): Laravel report card and school fees payment app with a parent portal.
+- [LendLoop](https://github.com/amowogbaje/lendloop): neighbourhood tool-lending app (Next.js, Convex, Clerk, n8n).
 
 ## Contact
 - Email: hello@amowogbaje.com
